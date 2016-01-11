@@ -1,4 +1,5 @@
 `!!!注：2.0版本很多操作已经被废弃，支持的操作以实际为准`
+***
 ## 源码构建
 #### 下载
 `git clone https://github.com/jerrysearch/thriftnameserver.git`
@@ -15,7 +16,7 @@ unzip thriftnameserver-<version>-bin.zip
 cd thriftnameserver-<version>
 ```
 ## zip包构建
-***
+
 ## 目录结构
 ```
 drwxr-xr-x. 2 user user 4096 Dec 23 11:40 tools   //管理工具
