@@ -2,7 +2,7 @@
 * 修改配置文件
 ````
 cat config/core.properties
-hostname=118.26.167.11
+hostname=<listen ip>
 默认取本机hostname
 ````
 * 在多台机器上分别启动tns实例
@@ -49,7 +49,7 @@ FAIL, Exception : java.net.ConnectException: Connection refused
 `./nodetool loadService service.cfg`
 
 ```
-web@qibaike-device2:/home/workspace/thriftnameserver/releases/thriftnameserver-2.1.0/tools#./nodetool loadService service.cfg
+./nodetool loadService service.cfg
 Welcome to JMX terminal. Type "help" for available commands.
 #Connection to 12951 is opened
 #bean is set to SNodeManagerMBean:name=sNodeManagerMBean
@@ -70,9 +70,9 @@ Welcome to JMX terminal. Type "help" for available commands.
 #operation returns:
     STATE               HOST                ID                  TIMESTAMP
 
-    UP                  118.26.167.11       1451210998957       1451217865846
-    UP                  118.26.167.9        1451211019950       1451217794627
-    UP                  118.26.167.8        1451211115271       1451217770469
+    UP                  D2                  1451210998957       1451217865846
+    UP                  D3                  1451211019950       1451217794627
+    UP                  D4                  1451211115271       1451217770469
 
 #disconnected
 #bye
@@ -109,7 +109,7 @@ OK !
 #disconnected
 #bye
 
-web@qibaike-device2:/home/workspace/thriftnameserver/releases/thriftnameserver-2.1.0/tools#./nodetool serviceStatus
+./nodetool serviceStatus
 Welcome to JMX terminal. Type "help" for available commands.
 #Connection to 12951 is opened
 #bean is set to SNodeManagerMBean:name=sNodeManagerMBean
