@@ -1,7 +1,7 @@
 `!!!注：2.0版本很多操作已经被废弃，支持的操作以实际为准`
 ## 源码构建
 #### 下载
-`git clone ssh://git@git.ws.700bike.com.cn:18822/pubservice/thriftnameserver.git`
+`git clone https://github.com/jerrysearch/thriftnameserver.git`
 #### 服务器上构建
 ```
 cd thriftnameserver
@@ -15,17 +15,14 @@ unzip thriftnameserver-<version>-bin.zip
 cd thriftnameserver-<version>
 ```
 ## zip包构建
-
-* 从[releases](https://git.ws.700bike.com.cn/pubservice/thriftnameserver/tags)下载相应版本zip包
-* `unzip thriftnameserver-version-bin.zip`
-
+***
 ## 目录结构
 ```
-drwxr-xr-x. 2 web web 4096 Dec 23 11:40 tools   //交互工具
-drwxr-xr-x. 2 web web 4096 Dec 23 11:40 lib  //依赖jar包
-drwxr-xr-x. 2 web web 4096 Dec 23 11:41 config  //配置文件
-drwxr-xr-x. 2 web web 4096 Dec 23 11:41 bin  //管理脚本
-drwxr-xr-x. 2 web web 4096 Dec 23 11:40 agent  //加载配置文件agent
+drwxr-xr-x. 2 user user 4096 Dec 23 11:40 tools   //管理工具
+drwxr-xr-x. 2 user user 4096 Dec 23 11:40 lib  //依赖jar包
+drwxr-xr-x. 2 user user 4096 Dec 23 11:41 config  //配置文件
+drwxr-xr-x. 2 user user 4096 Dec 23 11:41 bin  //启动脚本
+drwxr-xr-x. 2 user user 4096 Dec 23 11:40 agent  //加载配置文件agent
 ```
 ## 启动
 ```
