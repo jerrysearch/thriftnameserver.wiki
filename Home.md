@@ -10,3 +10,4 @@ Welcome to the thriftnameserver wiki!
 * [why](./why)
 * [design principle](./design-principle)
 
+![tns交流群](https://static.oschina.net/uploads/img/201601/12170350_IOZ2.png)
