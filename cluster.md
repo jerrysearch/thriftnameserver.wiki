@@ -59,6 +59,19 @@ TSNode(host:D4, port:7912, id:1452137303199, vNodes:0, pingFrequency:10, service
 #disconnected
 #bye
 ```
+* 单独增加一个service node
+`./nodetool onLine drpc D4 7912 30`
+
+```
+Welcome to JMX terminal. Type "help" for available commands.
+#Connection to 14524 is opened
+#bean is set to SNodeManagerMBean:name=sNodeManagerMBean
+#calling operation onLine of mbean SNodeManagerMBean:name=sNodeManagerMBean
+#operation returns:
+TSNode(host:D4, port:7912, id:1452582139000, vNodes:0, pingFrequency:30, serviceName:drpc, state:Joining, timestamp:1452582139000)
+#disconnected
+#bye
+```
 * 查看集群状态
 `./nodetool clusterstatus`
 
