@@ -136,3 +136,11 @@ UP             drpc           D4              7912           1452076688410  20  
 #disconnected
 #bye
 ```
+
+#### nodetool 最佳实践(自动补全)
+* chmod u+x nodetool
+* bash_profile中增加`complete -f -W "meet clusterStatus serviceStatus offLine onLine loadService" nodetool`
+* source ~/.bash_profile
+* ./nodetool [tab]
+
+这时执行nodetool时就可以使用自动补全工具了!
