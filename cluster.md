@@ -137,10 +137,16 @@ UP             drpc           D4              7912           1452076688410  20  
 #bye
 ```
 
-#### nodetool 最佳实践(自动补全)
+#### nodetool 最佳实践
+###### 自动补全
 * chmod u+x nodetool
 * bash_profile中增加`complete -f -W "meet clusterStatus serviceStatus offLine onLine loadService" nodetool`
 * source ~/.bash_profile
 * ./nodetool [tab]
 
 这时执行nodetool时就可以使用自动补全工具了!
+
+###### 节点宕机邮件通知
+tns支持节点（tns node、service node）宕机邮件通知功能，并且已经引入mail包，使用时配置log4j.properties，增加error级别的mail appender即可，当宕机发生会通过邮件得到通知。
+
+节点恢复的事件会通过warn输出到log，对该信息同样敏感的话，也可以配置到mail appender。
