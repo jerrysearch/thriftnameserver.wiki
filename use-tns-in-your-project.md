@@ -10,12 +10,12 @@
 
 ## 在client中使用tns
 
-* 添加maven依赖
+* 添加maven依赖[tnsclient](https://github.com/jerrysearch/tnsclient)
 ```
 <dependency>
   <groupId>com.qibaike</groupId>
   <artifactId>tnsclient</artifactId>
-  <version>2.0.0</version>
+  <version>2.1.2</version>
 </dependency>
 ```
 
@@ -32,5 +32,9 @@ ThriftPool pool = new ThriftPool(clusterPool, "local_test", "drpc", 10);
 ```
 TSNode tsnode = pool.getOne();
 ```
-
 * 用这个thrift service node执行业务
+* 移除一个tsnode
+```
+pool.brokenNode(tsnode);
+```
+
