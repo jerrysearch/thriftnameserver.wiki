@@ -9,8 +9,8 @@
 * 完成以上几步，tns就可以ping thrift server了
 
 ## 在client中使用tns
-
-* 添加maven依赖[tnsclient](https://github.com/jerrysearch/tnsclient)
+1. tnsclient已经上传到[maven.oschina.net](http://maven.oschina.net/home.html)，可以直接使用该仓库
+2. 直接将[tnsclient](https://github.com/jerrysearch/tnsclient)下载到本地添加maven依赖，然后自己构建
 ```
 <dependency>
   <groupId>com.qibaike</groupId>
@@ -37,4 +37,3 @@ TSNode tsnode = pool.getOne();
 ```
 pool.brokenNode(tsnode);
 ```
-
