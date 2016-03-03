@@ -1,9 +1,8 @@
-### 快速入门
-
+**快速入门**
 * [tutorials](./tutorials)
 * [cluster](./cluster)
 * [use tns in your project](./use-tns-in-your-project)
 
-### 进阶
+**进阶**
 * [why](./why)
 * [design principle](./design-principle)
