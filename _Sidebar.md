@@ -6,3 +6,4 @@
 **进阶**
 * [why](./why)
 * [design principle](./design-principle)
+* [different-usage-patterns](./different-usage-patterns)
