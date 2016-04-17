@@ -19,6 +19,6 @@ tns采用`加权随机`的方法实现负载均衡
 
 tns自身并不提供master\slave功能，通过tnsclient在调用某个服务时实现。同样基于vNodes机制,tnsclient将获取到的某服务的所有实例,根据vNodes进行自然排序，vNodes小的节点有先，若vNodes相同，再根据id进行排序
 
-同上面例子，如果采用master\slave模式，a1 vnodes最小，排在第一位，作为master；假如a1 down掉，那么a2或a3被提升为master，那么此时a2和a3 vnodes相同，所以id小的会被提升为master
+同上面例子，如果采用master\slave模式，a1 vnodes最小，排在第一位，作为master；假如a1 down掉，那么a2或a3被提升为master，此时a2和a3 vnodes相同，所以id小的会被提升为master
 
 在tnsclient中使用`MaterSlaveTSNodeIndexBuilder`和`MasterSlaveTSNodeSelector`
