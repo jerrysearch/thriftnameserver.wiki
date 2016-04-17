@@ -9,5 +9,6 @@ Welcome to the thriftnameserver wiki!
 ## 进阶
 * [why](./why)
 * [design principle](./design-principle)
+* [different-usage-patterns](./different-usage-patterns)
 
 ![tns交流群](https://static.oschina.net/uploads/img/201601/12170350_IOZ2.png)
