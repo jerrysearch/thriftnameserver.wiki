@@ -6,4 +6,4 @@
 **进阶**
 * [why](./why)
 * [design principle](./design-principle)
-* [different-usage-patterns](./different-usage-patterns)
+* [different usage patterns and gray release](./different usage patterns and gray release)
