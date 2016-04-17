@@ -22,3 +22,8 @@ tns自身并不提供master\slave功能，通过tnsclient在调用某个服务�
 同上面例子，如果采用master\slave模式，a1 vnodes最小，排在第一位，作为master；假如a1 down掉，那么a2或a3被提升为master，此时a2和a3 vnodes相同，所以id小的会被提升为master
 
 在tnsclient中使用`MaterSlaveTSNodeIndexBuilder`和`MasterSlaveTSNodeSelector`
+
+# gray release
+    所谓灰度发布，就是对要发布的程序先小批量上线，一旦出现问题，不至于影响到所有用户
+
+    tns实现方式天然具有灰度发布的特性。基于vNodes，并且采用load balance模式，我们只需将发布的新节点的vNodes设置比较小（权重低），那么线上的流量只会有一小部分流到这个新节点，从而实现灰度发布的效果
