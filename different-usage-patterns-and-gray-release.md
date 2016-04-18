@@ -11,7 +11,7 @@ tns采用`加权随机`的方法实现负载均衡
 
 在tnsclient中使用`LoadbalanceTSNodeIndexBuilder`和`RandomTSNodeSelector`
 
-## master\slave
+## master/slave
 
 在集群模式中，我们希望将请求分发到主节点（master），然后当master down后，将请求分发到某slave节点
 
