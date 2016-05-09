@@ -33,7 +33,10 @@ ThriftPool pool = new ThriftPool(clusterPool, "local_test", "drpc", 10);
 TSNode tsnode = pool.getOne();
 ```
 * 用这个thrift service node执行业务
-* 移除一个tsnode
+
+## 故障移除
+
+移除一个tsnode
 ```
 pool.brokenNode(tsnode);
 ```
