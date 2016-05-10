@@ -21,8 +21,8 @@
 
 * 在client中构建clusterpool及thriftpool
 ```
-ClusterPool clusterPool = new ClusterPool("local_test", "D2", "D3", "D4");
-ThriftPool pool = new ThriftPool(clusterPool, "local_test", "drpc", 10);
+ClusterPool clusterPool = new ClusterPool("D2", "D3", "D4");
+ThriftPool pool = new ThriftPool(clusterPool, "drpc", 10);
 ```
 `注：`
  + `clusterpool建议单例，clusterpool负责监听tns的变化，一个即可`
