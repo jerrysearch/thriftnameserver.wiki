@@ -1,6 +1,5 @@
 **快速入门**
-* [tutorials](./tutorials)
-* [cluster](./cluster)
+* [deploy cluster](./deploy-cluster)
 * [use tns in your project](./use-tns-in-your-project)
 
 **进阶**
