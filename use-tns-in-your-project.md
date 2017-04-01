@@ -3,7 +3,7 @@
 ## 使server支持tns
 
 * 导入poolAble.thrift
-* 让自己的`service extends poolAble.PoolAble`
+* 让自己的`service extends poolAble.thrift`
 * 以`TBinaryProtocol`启动thrift server
 * 在tns中loadservice列表
 * 完成以上几步，tns就可以ping thrift server了
