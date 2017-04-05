@@ -1,8 +1,6 @@
-# why develop tns
-
 &ensp;&ensp;&ensp;&ensp;RPC很好用，用于微服务对服务端、客户端都非常友好，但即使比较流行的thrift也只提供了RPC框架，对于用在分布式的复杂环境中，需要自己处理负载均衡、高可用、平滑扩展等问题</p>
 
-#### why not haproxy、nginx
+## why not haproxy、nginx
 
 
 &ensp;&ensp;&ensp;&ensp;解决网络可靠性的唯一途径是心跳。
@@ -13,9 +11,9 @@
   
 &ensp;&ensp;&ensp;&ensp;为什么说和用户进程没关系有漏洞。tcp是个流式协议，A到B场景中，通道就像水管，数据就是水管中的水，A发送数据到B，B得接收啊，Linux内核会为每个socket文件描述符创建一个读buffer和一个写buffer，A到B的数据，先会被内核进程放到对应的读buffer（非无限大），数据被B ack给A，A就认为数据发送成功（不等于B上的server处理成功，因为这时server可能还没处理）进入到读buffer的数据需要被用户进程处理，假如用户进程处理不过来了或不能处理了，数据就会一直在buffer中，这时A再发数据到B就会被阻塞住（大bug），然后就timeout了（推送bug就是这个原因）。综上，tcp的ack机制无法根本解决高可靠问题，zookeeper方案也不行，此处省略一万字。。。。
 
-#### why not zookeeper
+## why not zookeeper
 
-#### heartbeat
+## heartbeat
 
  &ensp;&ensp;&ensp;&ensp;数据包必须到用户进程。心跳机制，通常A发数据到B，要B的server给一个回应，这样A就认为B的server还活着，通道OK！
 
