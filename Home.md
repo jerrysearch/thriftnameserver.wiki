@@ -2,7 +2,7 @@ Welcome to the thriftnameserver wiki!
 
 ## 快速入门
 
-* [cluster](./cluster)
+* [deploy cluster](./deploy-cluster)
 * [use tns in your project](./use-tns-in-your-project)
 
 ## 进阶
