@@ -1,6 +1,7 @@
 **QuickStart**
 * [deploy cluster](./deploy-cluster)
 * [use tns in your project](./use-tns-in-your-project)
+* [monitor with console](./monitor-with-console)
 
 **Advanced**
 * [why](./why)
