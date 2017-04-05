@@ -1,4 +1,3 @@
-# monitor with console
 
 console 用于监控cluster中的两大类事件，帮助开发人员进行系统追踪和问题验证。
 
