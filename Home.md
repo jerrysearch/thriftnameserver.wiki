@@ -7,7 +7,7 @@ Welcome to the tns wiki!
 * [monitor with console](./monitor-with-console)
 
 ## Advanced
-* [why](./why)
+* [why develop tns](./why-develop-tns)
 * [design principle](./design-principle)
 * [different usage patterns and gray release](./different-usage-patterns-and-gray-release)
 * [cap in tns](./cap-in-tns)
