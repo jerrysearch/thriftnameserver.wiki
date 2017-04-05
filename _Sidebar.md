@@ -5,4 +5,5 @@
 **Advanced**
 * [why](./why)
 * [design principle](./design-principle)
-* [different usage patterns and gray release](different-usage-patterns-and-gray-release)
+* [different usage patterns and gray release](./different-usage-patterns-and-gray-release)
+* [cap](./cap-in-tns)
