@@ -9,5 +9,6 @@ Welcome to the tns wiki!
 * [why](./why)
 * [design principle](./design-principle)
 * [different usage patterns and gray release](./different-usage-patterns-and-gray-release)
+* [cap](./cap-in-tns)
 
 ![tns交流群](https://static.oschina.net/uploads/img/201601/12170350_IOZ2.png)
