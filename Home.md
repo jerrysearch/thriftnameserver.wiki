@@ -1,4 +1,4 @@
-Welcome to the thriftnameserver wiki!
+Welcome to the tns wiki!
 
 ## 快速入门
 
