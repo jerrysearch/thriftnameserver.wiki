@@ -1,11 +1,11 @@
 Welcome to the tns wiki!
 
-## 快速入门
+## QuickStart
 
 * [deploy cluster](./deploy-cluster)
 * [use tns in your project](./use-tns-in-your-project)
 
-## 进阶
+## Advanced
 * [why](./why)
 * [design principle](./design-principle)
 * [different usage patterns and gray release](./different-usage-patterns-and-gray-release)
