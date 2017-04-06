@@ -1,6 +1,6 @@
 # 两种模式
 
-tns客户端[tnsclient](https://github.com/jerrysearch/tnsclient)支持不同的使用模式，包括load balance、master\slave模式，接下来介绍不同模式的作用和设计原理
+tns客户端[tnsclient](https://github.com/jerrysearch/tns/tree/master/client)支持不同的使用模式，包括load balance、master\slave模式，接下来介绍不同模式的作用和设计原理
 
 ## load balance
 在集群模式中，一个请求过来后要通过某种策略将请求分配到后台某个服务器上，这个策略我们可以称为负载均衡
