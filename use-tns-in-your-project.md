@@ -18,15 +18,15 @@
 </dependency>
 ```
 
-* 在client中构建clusterpool及thriftpool
+* 在client中构建ClusterPool及ServicePool
 
 ```java
 ClusterPool clusterPool = new ClusterPool("D2", "D3", "D4");
-ThriftPool pool = new ThriftPool(clusterPool, "drpc", 10);
+ServicePool pool = new ServicePool(clusterPool, "drpc", 10);
 ```
 `注：`
- + `clusterpool建议单例。clusterpool负责监听tns的变化，一个即可`
- + `thriftpool建议一个service保持一个pool即可，thriftpool负责监听单个service的变化`
+ + `ClusterPool建议单例。ClusterPool负责监听tns的变化，一个即可`
+ + `ServicePool建议一个service保持一个pool即可，ServicePool负责监听单个service的变化`
 
 * 取一个tsnode
 
