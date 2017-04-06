@@ -20,3 +20,25 @@ tns(cluster)主要分两类事件：
 java -jar tns-console-[version]-jar-with-dependencies.jar (one of cluster hostname)
 ```
 ![console](https://github.com/jerrysearch/tns/blob/master/console/console.png)
+
+## explain
+
+console按真实事件发生过程进行输出，每秒输出一次，每次输出内容为上一次事件的下一秒事件，若这一秒没有事件用*占行。
+
+**console 输出内容及含义如下：**
+
+| cTime | eTime | source | operation | attributes |
+| --- | --- | --- | --- | --- |
+| 当前时间 | 事件发生时间 | 事件发起者 | 事件类型 | 事件属性 |
+
+**source内容为pid@hostname**
+
+**operation有如下几种事件类型：**
+
+| 事件 | 描述 |
+| --- | --- |
+| SYNC_CLUSTER | client同步cluster node列表 |
+| SYNC_SERVICE | client同步service node列表 |
+| PING_SERVICE | cluster定时ping某service事件 |
+| SYNC_CAS | cluster间定时同步cluster、service node列表 |
+| TAKE_LEVENT | console从cluster node获取事件列表 |
