@@ -25,9 +25,9 @@ tns 针对以上不可变约束满足`最终一致性`
 对于移除service node，tns需要经历两个阶段：Leaving阶段和Tombstone阶段
 
 * Leaving阶段
- + 被移除的service node会被立即变更状态为Leaving，并取消对应的ping任务
- + 在周期T内，状态会被传输到下个节点
- + 最终在（N－1）T内，状态会被传输到所有节点
+    + 被移除的service node会被立即变更状态为Leaving，并取消对应的ping任务
+    + 在周期T内，状态会被传输到下个节点
+    + 最终在（N－1）T内，状态会被传输到所有节点
 * Tombstone阶段
     + tns中有一Tombstone任务，每隔10分钟运行一次
     + 每次运行检查service node状态
