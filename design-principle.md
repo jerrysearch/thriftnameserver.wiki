@@ -1,2 +1,2 @@
-![tns结构](https://cloud.githubusercontent.com/assets/2673307/24901604/30eb74ba-1eda-11e7-8834-c377bc6ead3d.png)
+![tns结构](https://cloud.githubusercontent.com/assets/2673307/24901822/d01e71f4-1eda-11e7-93ec-996d26b316a4.png)
 ![tns cluster工作方式](https://cloud.githubusercontent.com/assets/2673307/24901749/9edf0f90-1eda-11e7-8530-96d2d64165b8.png)
