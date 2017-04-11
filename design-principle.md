@@ -1,2 +1,2 @@
-![tns结构](https://static.oschina.net/uploads/img/201602/23130943_dhhT.jpg)
-![tns cluster工作方式](https://static.oschina.net/uploads/img/201602/23131200_0TGz.jpg)
+![tns结构](https://cloud.githubusercontent.com/assets/2673307/24901604/30eb74ba-1eda-11e7-8834-c377bc6ead3d.png)
+![tns cluster工作方式](https://cloud.githubusercontent.com/assets/2673307/24901749/9edf0f90-1eda-11e7-8530-96d2d64165b8.png)
