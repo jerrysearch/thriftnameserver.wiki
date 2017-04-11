@@ -12,4 +12,4 @@ Welcome to the tns wiki!
 * [different usage patterns and gray release](./different-usage-patterns-and-gray-release)
 * [cap in tns](./cap-in-tns)
 
-![tns交流群](https://static.oschina.net/uploads/img/201601/12170350_IOZ2.png)
+![tns交流群](https://cloud.githubusercontent.com/assets/2673307/24901987/54a9db16-1edb-11e7-9ef9-b6db8486e456.png)
