@@ -1,6 +1,4 @@
-# cap in tns
 
-分布式系统会面临CAP问题
 # cap
 
 C：一致性
