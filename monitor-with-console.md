@@ -11,8 +11,7 @@ tns(cluster)主要分两类事件：
 
 ## download
 
-1. 从[releases](https://github.com/jerrysearch/tns/releases)页面下载同cluster版本匹配的console
-2. 解压zip文件，解压后的jar包可直接运行
+从[releases](https://github.com/jerrysearch/tns/releases)页面下载同cluster版本匹配的console
 
 ## useage
 
