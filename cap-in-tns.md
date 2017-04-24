@@ -50,13 +50,13 @@ tns 针对以上不可变约束满足`最终一致性`
 * Tombstone阶段
     + 检查service node状态
         + 若状态为Tombstone_1，且已停留了足够长时间，将状态变更为Tombstone
-        + 若状态为Tombstone，直接移除
+        + 若状态为Tombstone，且已停留了足够长时间，直接移除
 
 * 处于Leaving状态的节点仍会同步给其它节点；处于Tombstone_1、Tombstone状态的节点不会同步给其它节点；这三种状态均不接受状态更新；
 
 ***为什么这么设计？***
 
-> 保证Leaving状态广播到整个集群；保证在真正移除前，集群所有节点处于Tombstone状态（保证移除后，该service node不会再被同步回来）。
+> 保证Leaving状态广播到整个集群；保证在真正移除前，集群所有节点处于Tombstone_1或Tombstone状态（保证移除后，该service node不会再被同步回来）。
 >
 >假设处于Leaving状态的service node，未能广播给整个集群，会出现部分cluster node执行了移除操作，最终导致移除后被那些没能收到Leaving请求的节点将数据又同步回来，导致下线service node失败；另外，处于Tombstone状态的service node，节点一旦被执行移除，其上一个节点待移除数据可能处于Leaving甚至是UP状态，数据可能会被同步回来，最终导致集群出现错误，所以必须保证，在集群某节点在执行真正移除前，其余节点至少处于Tombstone_1或Tombstone状态。
 >
