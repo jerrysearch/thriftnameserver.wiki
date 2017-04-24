@@ -18,7 +18,7 @@ tns(cluster)主要分两类事件：
 ```shell
 java -jar tns-console-[version]-jar-with-dependencies.jar (one of cluster hostname)
 ```
-![console](https://github.com/jerrysearch/tns/blob/master/console/console.png)
+![console](https://cloud.githubusercontent.com/assets/2673307/25324769/39b543a8-28fa-11e7-96a6-1baf7021d512.png)
 
 ## explain
 
