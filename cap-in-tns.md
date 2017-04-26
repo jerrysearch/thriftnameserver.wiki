@@ -34,9 +34,9 @@ tns 针对以上不可变约束满足`最终一致性`
 
 ![Service 状态机](https://cloud.githubusercontent.com/assets/2673307/25260393/73cfa610-267e-11e7-8bd4-37f6df6bcbd0.png)
 
-对于移除service node，cluster 需要经历四个阶段：Leaving、Tombstone_1、Tombstone、Removed
+对于移除service node，cluster 需要经历四个阶段：Leaving、Tombstone_1、Tombstone、Remove
 
-其中Tombstone_1、Tombstone、Removed阶段由后台任务周期执行触发
+其中Tombstone_1、Tombstone、Remove阶段由后台任务周期执行触发
 
 * Leaving阶段
     + 被移除的service node会被立即变更状态为Leaving，并取消对应的ping任务
@@ -51,7 +51,7 @@ tns 针对以上不可变约束满足`最终一致性`
     + 检查service node状态
         + 若状态为Tombstone_1，且已停留了足够长时间，将状态变更为Tombstone
 
-* Removed阶段
+* Remove阶段
     + 检查service node状态
         + 若状态为Tombstone，且已停留了足够长时间，直接移除
 
