@@ -126,19 +126,6 @@ UP             crpc-2.1       D2              7913           1490580035992  10  
 #bye
 ```
 
-* 下线一个service node `./nodetool offLine drpc 1452134628511`
-
-```
-Welcome to JMX terminal. Type "help" for available commands.
-#Connection to 12951 is opened
-#bean is set to SNodeManagerMBean:name=sNodeManagerMBean
-#calling operation offLine of mbean SNodeManagerMBean:name=sNodeManagerMBean
-#operation returns:
-OK !
-#disconnected
-#bye
-```
-
 ## nodetool 最佳实践
 #### 自动补全
 1.  chmod u+x nodetool
